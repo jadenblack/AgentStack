@@ -10,7 +10,7 @@ python = ">=3.10,<=3.13"
 agentops = "^0.3.12"
 crewai = "^0.63.6"
 crewai-tools= "0.12.1"
-python-dotenv="1.0.1"
+python-dotenv="1.2.2"
 
 [project.scripts]
 stock_analysis = "stock_analysis.main:run"
